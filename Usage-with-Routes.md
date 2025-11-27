@@ -475,5 +475,5 @@ export const routes: Routes = [
 
 ---
 
-**Previous:** [Controlling Access in Views](./Controlling-Access-in-Views.md)
-**Next:** [Policies](./Policies.md)
+**Previous:** [Controlling Access in Views](./Controlling-Access-in-Views)
+**Next:** [Policies](./Policies)
