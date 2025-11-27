@@ -376,5 +376,5 @@ canEdit = hasPermission('edit');
 
 ---
 
-**Previous:** [Managing Roles](./Managing-Roles.md)
-**Next:** [Usage with Routes](./Usage-with-Routes.md)
+**Previous:** [Managing Roles](./Managing-Roles)
+**Next:** [Usage with Routes](./Usage-with-Routes)
