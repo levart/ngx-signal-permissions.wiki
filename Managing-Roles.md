@@ -292,5 +292,5 @@ export class UserComponent {
 
 ---
 
-**Previous:** [Managing Permissions](./Managing-Permissions.md)
-**Next:** [Controlling Access in Views](./Controlling-Access-in-Views.md)
+**Previous:** [Managing Permissions](./Managing-Permissions)
+**Next:** [Controlling Access in Views](./Controlling-Access-in-Views)
