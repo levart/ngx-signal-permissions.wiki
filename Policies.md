@@ -404,5 +404,5 @@ interface Policy {
 
 ---
 
-**Previous:** [Usage with Routes](./Usage-with-Routes.md)
-**Next:** [Common Use Cases](./Common-Use-Cases.md)
+**Previous:** [Usage with Routes](./Usage-with-Routes)
+**Next:** [Common Use Cases](./Common-Use-Cases)
