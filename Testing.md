@@ -520,5 +520,5 @@ Creates an isolated store instance.
 
 ---
 
-**Previous:** [Common Use Cases](./Common-Use-Cases.md)
-**Next:** [Migration Guide](./Migration-Guide.md)
+**Previous:** [Common Use Cases](./Common-Use-Cases)
+**Next:** [Migration Guide](./Migration-Guide)
