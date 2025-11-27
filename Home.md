@@ -78,20 +78,20 @@ export class DashboardComponent {
 ## Wiki Pages
 
 ### Basics
-- [Managing Permissions](./Managing-Permissions.md) - Load, add, remove, and check permissions
-- [Managing Roles](./Managing-Roles.md) - Define and manage role-based access
-- [Controlling Access in Views](./Controlling-Access-in-Views.md) - Directives, pipes, and components
+- [Managing Permissions](./Managing-Permissions) - Load, add, remove, and check permissions
+- [Managing Roles](./Managing-Roles) - Define and manage role-based access
+- [Controlling Access in Views](./Controlling-Access-in-Views) - Directives, pipes, and components
 
 ### Routing
-- [Usage with Routes](./Usage-with-Routes.md) - Route guards and protection
+- [Usage with Routes](./Usage-with-Routes) - Route guards and protection
 
 ### Advanced
-- [Policies](./Policies.md) - Complex permission rules as reusable policies
-- [Common Use Cases](./Common-Use-Cases.md) - Real-world patterns and examples
+- [Policies](./Policies) - Complex permission rules as reusable policies
+- [Common Use Cases](./Common-Use-Cases) - Real-world patterns and examples
 
 ### Testing & Migration
-- [Testing](./Testing.md) - Testing utilities and patterns
-- [Migration from ngx-permissions](./Migration-Guide.md) - Migration guide
+- [Testing](./Testing) - Testing utilities and patterns
+- [Migration from ngx-permissions](./Migration-Guide) - Migration guide
 
 ## Demo
 
