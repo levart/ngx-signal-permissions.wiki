@@ -569,5 +569,5 @@ permissionGuard({
 
 ---
 
-**Previous:** [Policies](./Policies.md)
-**Next:** [Testing](./Testing.md)
+**Previous:** [Policies](./Policies)
+**Next:** [Testing](./Testing)
